@@ -1,0 +1,20 @@
+{
+  "name": "vibi-mcp-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal Vibi (vibi.pro) remote MCP server for Claude browser connector",
+  "main": "index.js",
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js && node --check smoke-test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.3.1",
+    "@modelcontextprotocol/node": "2.1.1",
+    "zod": "4.6.5"
+  }
+}

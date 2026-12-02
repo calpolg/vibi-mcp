@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: vibi-mcp-server
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: VIBI_API_KEY
+        sync: false
+      - key: MCP_ACCESS_TOKEN
+        sync: false
